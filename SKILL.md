@@ -17,6 +17,8 @@ metadata:
 
 ## 前置条件
 
+- 排查脚本与变现参考：兄弟仓库 https://github.com/benben858588/windows-app-footprint（含 audit_software.ps1 / remove_software_elevated.ps1 / uninstall_selftest.ps1 与 17 类 PowerShell 陷阱）。
+
 1. PowerShell 5.1 或 7，Windows。
 2. 4 个点位（P05/P06/P07/P14：`HKLM` 服务与计划任务等）必须提权；其余非提权可埋。
 3. **基线与复查必须同一权限级**。非提权读不到 `TaskCache` 任务与 ACL 锁死的 `ProgramData` 目录，混级比较会得出"残留变少"的假结论。
