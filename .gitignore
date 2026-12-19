@@ -1,0 +1,10 @@
+# local artifacts
+*.log
+*.verdict.md
+swaudit/
+_tmp/
+*~
+
+# editor / OS noise
+.vscode/
+Thumbs.db
