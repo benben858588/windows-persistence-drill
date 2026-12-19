@@ -1,0 +1,7 @@
+interface:
+  display_name: 驻留点位攻防演练
+  short_description: 在 14 个真实 Windows 驻留点位埋无害探针，量化排查脚本/EDR 的检出率、清理器的清除率，并核验副作用。仅限自有设备或隔离虚拟机。
+  default_prompt: 使用 $windows-persistence-drill 对我的清理脚本做一次驻留点位检测覆盖度演练
+
+policy:
+  allow_implicit_invocation: true
